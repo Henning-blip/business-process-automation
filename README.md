@@ -1,3 +1,4 @@
+
 # Business Process Automation (n8n)
 
 ## Business Process Automation **using n8n**
@@ -10,4 +11,4 @@ Reduction of manual copy-paste tasks across CRM tools and communication channels
 This repository leverages n8n to automate real estate brokerage processes through visual, modifiable, and scalable workflows.
 
 ### German Description
-Diese Repository enthält **visuelle, anpassbare und skalierbare** Workflows für die Automatisierung von Immobilienverwaltung mit n8n.
+Diese Repository enthält **visuelle, anpassbare und skalierbare** Workflows für die Automatisierung von Immobilienbrokerdurchführung mit n8n.
